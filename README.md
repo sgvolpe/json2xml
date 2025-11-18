@@ -30,6 +30,9 @@ Professional design: borders, shadows, and custom fonts.
 
 Fully client-side CSS and JS enhancements for a modern look.
 
+
+## Screenshots
+![img.png](img.png)
 ## Installation
 
 ### 1. Clone the repository
